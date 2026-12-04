@@ -163,6 +163,7 @@ const state = {
   categories: [],
 };
 
+
 // Supabase returns at most 1,000 rows per request. Now that older years are
 // imported (1,500+ invoices), anything that needs "all rows" must page through.
 // Pass a function that builds a FRESH query each call; add a unique tie-break
